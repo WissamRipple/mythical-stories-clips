@@ -4,7 +4,7 @@ One run makes and publishes ONE video. The channel owner has asked for this to r
 Everything needed is in this repository. Do not install packages or download anything.
 
 ## 1. Check first
-- Read `published.json`. If two entries already carry today's date (Europe/Stockholm), stop: the day is done.
+- Read `published.json`. The owner wants one video a day. If an entry already carries today's date (Europe/Stockholm), stop: the day is done.
 - Read `pending.json`: finished episodes that wait for an upload. If it holds any, take the OLDEST: run `render` for it, then do step 6 with it, and end the run there. Make no new episode in that run. If the upload limit is still reached, stop.
 - Only when `pending.json` is empty: make a new episode with steps 2-6.
 - The uploading service allows few uploads a day on its free plan (one a day in December 2026, reset at 09:00 Swedish time). The queue makes this work by itself: do not look for another way to upload.

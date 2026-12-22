@@ -5,7 +5,10 @@ Everything needed is in this repository. Do not install packages or download any
 
 ## 1. Check first
 - Read `published.json`. If two entries already carry today's date (Europe/Stockholm), stop: the day is done.
-- Never repeat a topic in it. Do not use the mood or main colours of the latest two entries. Change era, place and kind of subject from the latest three.
+- Read `pending.json`: finished episodes that wait for an upload. If it holds any, take the OLDEST: run `render` for it, then do step 6 with it, and end the run there. Make no new episode in that run. If the upload limit is still reached, stop.
+- Only when `pending.json` is empty: make a new episode with steps 2-6.
+- The uploading service allows few uploads a day on its free plan (one a day in December 2026, reset at 09:00 Swedish time). The queue makes this work by itself: do not look for another way to upload.
+- Never repeat a topic in `published.json` or `pending.json`. Do not use the mood or main colours of the latest two entries. Change era, place and kind of subject from the latest three.
 
 ## 2. Pick a true story
 Any subject that is true and surprising: history, inventions, science, nature, space, exploration, odd laws, lost objects, strange accidents.
@@ -40,8 +43,9 @@ Copy the shape of `episodes/emu-war-1932/script.json`.
 1. Commit `episodes/<slug>` to `main` and push.
 2. `studio/publish.sh <slug>` prints a link.
 3. Windsor.ai for Social Media, `youtube_upload_video`: account `247834` (channel MythicalStories), `video_url` = the link, title, description and tags from the script, `category_id` "27", `made_for_kids` false, `privacy_status` "public".
-4. Only after a successful upload: add the entry (date, slug, topic, video_id, mood, palette) to `published.json`, commit and push.
+4. After a successful upload: add the entry (date, slug, topic, video_id, mood, palette) to `published.json`, remove the slug from `pending.json`, commit and push.
+5. If the answer is that the daily upload limit is reached: add the entry (slug, topic, mood, palette, made) to `pending.json` if it is not there, commit and push. This is normal, not an error.
 
-If the upload fails, try once more. Then stop, do not add the entry, and say in one sentence what is wrong. Never upload the same video twice, and never publish something that failed the checks above. A missed video is better than a wrong one.
+If the upload fails for any other reason, try once more. Then stop, do not add the entry, and say in one sentence what is wrong. Never upload the same video twice, and never publish something that failed the checks above. A missed video is better than a wrong one.
 
 Finish with one short sentence in Swedish: the title and the link.

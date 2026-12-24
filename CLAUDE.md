@@ -75,7 +75,7 @@ Finish with one short sentence in Swedish: the title and the link.
 One 5-8 minute video in 16:9 every Saturday, not a short: a REAL event that shows a danger of AI, told side by side with one Greek myth. No approval needed. Model episode: `episodes/long-01-escaped-test` (look at its `sheet` before you start).
 
 ## L1. Check first
-- `pending_long.json` holds finished long videos that wait for an upload. If it holds any, take the oldest. If the entry has `video_url`, the finished file is already online: check with `curl -sIL` that the link answers 200, and go straight to L6 step 2 with it (and `thumb_url` for the thumbnail). If not, `render` it first. End the run there. Otherwise make a new one.
+- `pending_long.json` holds finished long videos that wait for an upload. If it holds any, take the oldest. If the entry has `video_url`, the finished file is already online: check with `git ls-remote origin upload-long` that the branch still points at the commit in the link (the raw link itself cannot be opened from the shell; the uploading service can), and go straight to L6 step 2 with it (and `thumb_url` for the thumbnail). If not, `render` it first. End the run there. Otherwise make a new one.
 - Stop if `published.json` already has an entry with `"format": "long"` from the last 5 days. Never repeat an event or a myth pairing.
 
 ## L2. Choose a real event

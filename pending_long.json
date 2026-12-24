@@ -6,6 +6,7 @@
   "myth": "Daedalus and the Labyrinth",
   "made": "2026-12-24",
   "video_url": "https://raw.githubusercontent.com/WissamRipple/mythical-stories-clips/99d6bd65dda13400b4c840d36909f452820617ac/long-01-escaped-test.mp4",
-  "thumb_url": "https://raw.githubusercontent.com/WissamRipple/mythical-stories-clips/99d6bd65dda13400b4c840d36909f452820617ac/long-01-escaped-test.jpg"
+  "thumb_url": "https://raw.githubusercontent.com/WissamRipple/mythical-stories-clips/99d6bd65dda13400b4c840d36909f452820617ac/long-01-escaped-test.jpg",
+  "note": "Corrected 24 December 19:50. Use THIS video_url and the description from `make.py desc`, not the ones in the failed upload on 24 December (commit d6c49a8). That file says OpenAI shut off the internet in May, which none of the reports say, and leaves out that the models Hugging Face names as refusing to help were Claude, which made this video. The owner has been told and has not yet seen the corrected version."
  }
 ]

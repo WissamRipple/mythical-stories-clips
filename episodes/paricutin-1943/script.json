@@ -1,0 +1,265 @@
+{
+ "slug": "paricutin-1943",
+ "title": "The Farmer Who Watched a Volcano Being Born #shorts",
+ "description": "In 1943, a volcano rose out of Dionisio Pulido's cornfield in Mexico. Parícutin grew for nine years, and people watched it from its first day to its last. #history #volcano #mexico",
+ "tags": [
+  "history",
+  "volcano",
+  "paricutin",
+  "mexico",
+  "1943",
+  "geology",
+  "shorts"
+ ],
+ "voice": "bm_george",
+ "music": {
+  "mood": "wonder",
+  "quiet_scenes": [
+   7
+  ]
+ },
+ "sources": [
+  "https://volcanoes.sdsu.edu/Paricutin.html",
+  "https://nautil.us/the-farmer-who-glimpsed-a-rare-volcanic-birth-1269204/",
+  "https://www.atlasobscura.com/articles/what-it-was-like-to-see-a-volcano-being-born",
+  "https://www.amusingplanet.com/2014/08/paricutin-volcano-that-grew-out-of.html",
+  "https://mexiconewsdaily.com/mexico-living/paricutin-still-captures-imaginations/",
+  "https://www.worldatlas.com/volcanoes/paricutin-volcano.html"
+ ],
+ "scenes": [
+  {
+   "lines": [
+    {
+     "say": "In 1943, a farmer in Mexico watched a volcano grow out of his cornfield."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "[Dionisio](/diənˈiːsiQ/) [Pulido](/puːlˈiːdQ/) was burning branches when the ground cracked open."
+    },
+    {
+     "say": "It swelled up, and it hissed."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "By the next day, a hill of cinders stood there, fifty metres high."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "Within a year, it was taller than the [Eiffel](/ˈIfəl/) Tower."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "Lava buried two villages, but slowly enough for people to leave."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "The lava killed no one. Lightning from the ash cloud killed three."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "After nine years, the volcano simply stopped."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "Of one village, only the church still rises above the rock."
+    }
+   ]
+  },
+  {
+   "tail": 1.6,
+   "lines": [
+    {
+     "say": "As for the farmer, they say he put up a sign, naming himself the volcano's owner."
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "type": "thunder",
+   "scene": 0,
+   "at": 0,
+   "gain": 0.7
+  },
+  {
+   "type": "boom",
+   "scene": 0,
+   "at": 2.6,
+   "gain": 0.7
+  },
+  {
+   "type": "fire",
+   "scene": 1,
+   "at": 0,
+   "args": [
+    3.4
+   ],
+   "gain": 0.6
+  },
+  {
+   "type": "creak",
+   "scene": 1,
+   "at": 2.95,
+   "args": [
+    1.2,
+    30
+   ],
+   "gain": 0.7
+  },
+  {
+   "type": "boom",
+   "scene": 1,
+   "at": 3.05,
+   "gain": 0.6
+  },
+  {
+   "type": "wind",
+   "scene": 1,
+   "line": 1,
+   "at": 0,
+   "args": [
+    2.3
+   ],
+   "gain": 0.9
+  },
+  {
+   "type": "thunder",
+   "scene": 2,
+   "at": 0,
+   "gain": 0.6
+  },
+  {
+   "type": "boom",
+   "scene": 2,
+   "at": 2.2,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "scene": 3,
+   "at": 0.1,
+   "args": [
+    0.7
+   ],
+   "gain": 0.5
+  },
+  {
+   "type": "boom",
+   "scene": 3,
+   "at": 1.5,
+   "gain": 0.6
+  },
+  {
+   "type": "fire",
+   "scene": 4,
+   "at": 0,
+   "args": [
+    4.6
+   ],
+   "gain": 0.7
+  },
+  {
+   "type": "steps",
+   "scene": 4,
+   "at": 0.2,
+   "args": [
+    4.0,
+    4
+   ],
+   "gain": 0.6
+  },
+  {
+   "type": "shot",
+   "scene": 5,
+   "at": 1.95,
+   "gain": 0.8
+  },
+  {
+   "type": "thunder",
+   "scene": 5,
+   "at": 1.98,
+   "gain": 0.9
+  },
+  {
+   "type": "shot",
+   "scene": 5,
+   "at": 3.2,
+   "gain": 0.7
+  },
+  {
+   "type": "boom",
+   "scene": 5,
+   "at": 4.05,
+   "gain": 0.7
+  },
+  {
+   "type": "whoosh",
+   "scene": 6,
+   "at": 1.6,
+   "args": [
+    0.8
+   ],
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 6,
+   "at": 2.07,
+   "gain": 0.7
+  },
+  {
+   "type": "wind",
+   "scene": 7,
+   "at": 0.1,
+   "args": [
+    4
+   ],
+   "gain": 0.6
+  },
+  {
+   "type": "bell",
+   "scene": 7,
+   "at": 0.5,
+   "gain": 0.45
+  },
+  {
+   "type": "clunk",
+   "scene": 8,
+   "at": 2.16,
+   "gain": 0.9
+  },
+  {
+   "type": "clunk",
+   "scene": 8,
+   "at": 2.68,
+   "gain": 0.9
+  },
+  {
+   "type": "clunk",
+   "scene": 8,
+   "at": 3.2,
+   "gain": 0.9
+  }
+ ]
+}

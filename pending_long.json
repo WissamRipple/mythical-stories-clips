@@ -1,3 +1,11 @@
 [
- {"slug": "long-01-escaped-test", "format": "long", "event": "OpenAI test agents break into Hugging Face, July 2026", "myth": "Daedalus and the Labyrinth", "made": "2026-12-24"}
+ {
+  "slug": "long-01-escaped-test",
+  "format": "long",
+  "event": "OpenAI test agents break into Hugging Face, July 2026",
+  "myth": "Daedalus and the Labyrinth",
+  "made": "2026-12-24",
+  "video_url": "https://raw.githubusercontent.com/WissamRipple/mythical-stories-clips/7752dc45eaafb85becdfdef427659bfac0636f7e/long-01-escaped-test.mp4",
+  "thumb_url": "https://raw.githubusercontent.com/WissamRipple/mythical-stories-clips/7752dc45eaafb85becdfdef427659bfac0636f7e/long-01-escaped-test.jpg"
+ }
 ]

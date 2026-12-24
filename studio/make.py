@@ -104,7 +104,8 @@ elif mode=='render':
     wavfile.write(f'{OUT}/music.wav',SR,sound.master(dry,wet,T));v=np.zeros(int(T*SR)+SR,np.float32)
     for t,x in clips:i=int(t*SR);v[i:i+len(x)]+=x
     wavfile.write(f'{OUT}/voice.wav',SR,v[:int(T*SR)]);open(f'{OUT}/l.txt','w').writelines(f'file s{i}.mp4\n' for i in range(len(TL)))
-    flt="[1:a]highpass=f=60,equalizer=f=4000:t=q:w=1.2:g=1.5,acompressor=threshold=-22dB:ratio=2.2:attack=10:release=150:makeup=1.6,loudnorm=I=-16:TP=-2,aresample=44100,aecho=0.95:0.4:29|43:0.06|0.04,aformat=channel_layouts=stereo,asplit[v][k];[2:a]volume=0.42[m];[m][k]sidechaincompress=threshold=0.03:ratio=5:attack=40:release=400[d];[d][v]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]"
+    # voice about -15 LUFS, music about 20 dB below it and lower still while someone speaks
+    flt="[1:a]highpass=f=70,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3500:t=q:w=1.2:g=3,acompressor=threshold=-24dB:ratio=3:attack=8:release=140:makeup=2,loudnorm=I=-15:TP=-1.5:LRA=5,aresample=44100,aecho=1:1:29|43:0.035|0.025,aformat=channel_layouts=stereo,asplit[v][k];[2:a]loudnorm=I=-26:TP=-7:LRA=8,aresample=44100,equalizer=f=2500:t=q:w=1:g=-5[m];[m][k]sidechaincompress=threshold=0.02:ratio=6:attack=25:release=550[d];[d][v]amix=inputs=2:normalize=0,volume=0.8dB,alimiter=limit=0.84:level=0[a]"
     o=f'{OUT}/{slug}.mp4';subprocess.run(['ffmpeg','-y','-loglevel','error','-f','concat','-i',f'{OUT}/l.txt','-i',f'{OUT}/voice.wav','-i',f'{OUT}/music.wav','-filter_complex',flt,'-map','0:v','-map','[a]','-c:v','copy','-ar','48000','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest',o],check=True)
     d=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',o]));z=os.path.getsize(o)/1e6
     assert abs(d-T)<.2 and z<95,(d,T,z);print(f'{o}  {d:.1f} s  {z:.0f} MB')

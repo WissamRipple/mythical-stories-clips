@@ -1,28 +1,34 @@
 # Making one short, start to finish
 
 One run makes and publishes ONE video. The channel owner has asked for this to run without approvals.
+Since 24 December 2026 the channel makes ONLY Greek myths, in English, four times a week. The older episodes in this repository are true events: use them as models for craft, not for subject.
 Everything needed is in this repository. Do not install packages or download anything.
 
 ## 1. Check first
-- Read `published.json`. The owner wants one video a day. If an entry already carries today's date (Europe/Stockholm), stop: the day is done.
+- Read `published.json`. The owner wants at most one video a day, on Mondays, Wednesdays, Fridays and Sundays. If an entry already carries today's date (Europe/Stockholm), stop: the day is done.
 - Read `pending.json`: finished episodes that wait for an upload. If it holds any, take the OLDEST: run `render` for it, then do step 6 with it, and end the run there. Make no new episode in that run. If the upload limit is still reached, stop.
 - Only when `pending.json` is empty: make a new episode with steps 2-6.
 - The uploading service allows few uploads a day on its free plan (one a day in December 2026, reset at 09:00 Swedish time). The queue makes this work by itself: do not look for another way to upload.
-- Never repeat a topic in `published.json` or `pending.json`. Do not use the mood or main colours of the latest two entries. Change era, place and kind of subject from the latest three.
+- Never repeat a topic in `published.json` or `pending.json`. Do not use the mood or main colours of the latest two entries. Change the kind of story from the latest three (a trick, a contest, a journey, a curse, a love story, a monster, a bargain).
 
-## 2. Pick a true story
-Any subject that is true and surprising: history, inventions, science, nature, space, exploration, odd laws, lost objects, strange accidents.
-- It must have one clear twist that can be said in one sentence, and things that can be drawn (a machine, an animal, a building, a journey).
-- Leave out: living people, events after 1970 that hurt people, current politics, wars still argued about, religion as the subject, crimes against children, suicide, medical advice, gore, brands and copyrighted characters.
-- Death may be mentioned in a plain sentence. Never show bodies, blood or anyone being hurt.
-- Check EVERY number, name and date with web search in at least two independent sources. If sources disagree, say "about" or leave it out. If the story turns out to be a myth, choose another. List the links in `sources`.
+## 2. Pick a Greek myth
+Only Greek mythology. The 47 myths from spring 2026 had a typical (median) 904 views; the later history clips had 71. `myths_done.json` lists them with their views.
+- What worked best: one person's drama told as if it happened today, such as a boast, a broken promise, a bargain with a small mistake, a jealous god. Pick stories like that.
+- Do not repeat a myth in `myths_done.json` that has 100 views or more. One with fewer than 100 may be told again with a new angle, a new title and new drawings, at most every fourth video.
+- It must have one clear twist that can be said in one sentence, and things that can be drawn (a creature, a ship, a machine, a palace, a journey).
+- Give each video its own point of view, something the usual retellings leave out: what the loser thought, the detail in the ancient text that changes the story, why the Greeks told it, who was really to blame. Say it plainly in the script and put it in `topic`. A bare retelling is not enough: YouTube does not pay for videos that look mass-produced.
+- Do not use one fixed template. Vary the opening, the number of scenes, the shots, the pace and the ending from the latest three.
+- Check the myth in at least two sources, and at least one must be an ancient text in translation (Homer, Hesiod, Apollodorus, Ovid, Euripides and others, for example on theoi.com or perseus.tufts.edu). Get names, family ties and the order of events right. Where versions differ, choose one and say "in one version" if it matters. Never present a myth as real history. List the links in `sources`.
+- Leave out: sexual violence, nudity, incest as the subject, suicide, harm to children shown or dwelt on, gore. Many myths hold such things: choose another myth, never a softened version that lies. Death may be mentioned in a plain sentence. Never show bodies, blood or anyone being hurt.
+- Draw your own gods and heroes. Do not copy the look of any film, game, series or comic.
 
 ## 3. Write `episodes/<slug>/script.json`
 Copy the shape of `episodes/emu-war-1932/script.json`.
 - 7-9 scenes, 90-120 spoken words, 35-50 seconds. British narrator, short plain sentences of at least 5 words (very short ones sound clipped).
-- Scene 0 is the hook: the strangest true fact, said at once. No "did you know", no greeting, no "like and subscribe".
+- Scene 0 is the hook: the strangest thing in the myth, said at once. No "did you know", no greeting, no "like and subscribe".
 - The end pays off the hook.
-- `title`: under 70 characters, true, ends with ` #shorts`. `description`: 1-2 sentences and 3 hashtags.
+- `title`: under 70 characters, honest, ends with ` #shorts`. The best titles named no one and teased the drama, such as "This King Outsmarted Death Twice And Paid Forever". `description`: 1-2 sentences, the ancient source it comes from, and 3 hashtags with #greekmythology among them.
+- Greek names are often missing from the voice's word list. Write them as below, and check the plan's output for each one.
 - `music.mood`: epic, playful, tense, mystery, solemn, wonder. `sfx` types are listed in `SFX` in `studio/sound.py`; keep gains 0.4-0.9.
 - `python3 studio/make.py <slug> plan` checks it and prints when each line is spoken. Names it does not know must be written `[Name](/ipa/)` in British sounds, e.g. `[Vasa](/vˈɑːsə/)`. Symbols used: A=ay I=eye Q=oh W=ow Y=oy, ʤ=j ʧ=ch, ˈ before the stressed vowel.
 

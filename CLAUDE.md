@@ -22,6 +22,20 @@ Only Greek mythology. The 47 myths from spring 2026 had a typical (median) 904 v
 - Leave out: sexual violence, nudity, incest as the subject, suicide, harm to children shown or dwelt on, gore. Many myths hold such things: choose another myth, never a softened version that lies. Death may be mentioned in a plain sentence. Never show bodies, blood or anyone being hurt.
 - Draw your own gods and heroes. Do not copy the look of any film, game, series or comic.
 
+### Series: "The Greeks Feared AI First"
+Many people are worried about AI, and the owner wants to use that interest. Every other video belongs to this series until it is finished; the videos between are ordinary myths, so that the two can be compared. The first new video is part 1. Take the parts in order, and mark each one in `published.json` and `pending.json` with `"series": "ai-1"`, `"ai-2"` and so on.
+1. Talos, the bronze giant who guarded Crete: a machine that could not be reasoned with, and had one weak point (Apollonius of Rhodes, Argonautica 4; Apollodorus 1.9.26).
+2. Midas: the wish that was granted word for word. A system that does exactly what you say, not what you mean (Ovid, Metamorphoses 11).
+3. The golden maidens of Hephaestus: made of gold, with mind, voice and strength, built to assist their maker (Homer, Iliad 18).
+4. Pandora: made to order, a gift one brother was warned about and accepted anyway (Hesiod, Works and Days).
+5. Daedalus and Icarus: the inventor knew the limits, the user did not listen (Ovid, Metamorphoses 8).
+6. Pygmalion: the man who preferred the companion he had made himself. Keep it about loneliness, nothing sexual (Ovid, Metamorphoses 10).
+7. Prometheus: who carries the blame, the one who gives the fire or those who use it? (Hesiod; Aeschylus, Prometheus Bound).
+Rules for the series:
+- The myth is the story. The link to AI is one or two lines, best at the hook or the end, and ends in a thought or a question for the viewer.
+- Be fair: the Greeks did not know or predict AI. Say that the story sounds familiar, or asks the same question. No claims about what AI will do, no doom, no numbers about jobs, no named companies, products or living people.
+- Titles tease the link, for example "The First Killer Robot Is 2,000 Years Old #shorts" (check that the age fits the source used). Do not put the same words in every title. Add #ai as one of the three hashtags.
+
 ## 3. Write `episodes/<slug>/script.json`
 Copy the shape of `episodes/emu-war-1932/script.json`.
 - 7-9 scenes, 90-120 spoken words, 35-50 seconds. British narrator, short plain sentences of at least 5 words (very short ones sound clipped).

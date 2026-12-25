@@ -1,0 +1,311 @@
+{
+ "slug": "talos-ai-1",
+ "series": "ai-1",
+ "title": "This 2,000-Year-Old Killer Robot Fell For One Lie #shorts",
+ "description": "Talos, the bronze giant who guarded Crete, was not beaten by force but by a promise. The nail and the promise are from Apollodorus, Library 1.9.26; the thirsty crew and the molten lead are from Apollonius of Rhodes, Argonautica 4. #greekmythology #talos #ai",
+ "tags": [
+  "greek mythology",
+  "talos",
+  "medea",
+  "argonauts",
+  "crete",
+  "bronze giant",
+  "ancient robot",
+  "ai",
+  "shorts"
+ ],
+ "voice": "bm_george",
+ "music": {
+  "mood": "epic",
+  "quiet_scenes": [
+   5,
+   8
+  ]
+ },
+ "sources": [
+  "https://theoi.com/Gigante/GiganteTalos.html",
+  "https://www.ancientworldmagazine.com/articles/talos-bronze-guardian"
+ ],
+ "scenes": [
+  {
+   "lines": [
+    {
+     "say": "Over two thousand years ago, the Greeks imagined a killer robot."
+    },
+    {
+     "say": "It was beaten by a promise."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "[Talos](/tˈAlɒs/) was a bronze giant, a gift from the god of the forge to the king of Crete."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "Three times a day, he ran around the whole island."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "Then came the Argo, full of thirsty heroes. He threw rocks at them."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "But one vein ran from his neck to his ankle, closed by a bronze nail."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "The witch Medea did not fight him. In one version, she made an offer."
+    },
+    {
+     "say": "Let me make you immortal."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "The giant believed her, and she pulled out the nail."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "His life ran out like molten lead, and he fell."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "Everyone remembers the nail. But the trick only worked because he wanted to live."
+    },
+    {
+     "say": "So was he just a machine?"
+    }
+   ],
+   "tail": 1.4
+  }
+ ],
+ "sfx": [
+  {
+   "type": "creak",
+   "scene": 0,
+   "at": 2.4,
+   "gain": 0.5
+  },
+  {
+   "type": "water",
+   "scene": 0,
+   "at": 0.3,
+   "args": [
+    5
+   ],
+   "gain": 0.4
+  },
+  {
+   "type": "boom",
+   "scene": 0,
+   "line": 1,
+   "at": 0.05,
+   "gain": 0.6
+  },
+  {
+   "type": "clunk",
+   "scene": 1,
+   "at": 1.65,
+   "gain": 0.9
+  },
+  {
+   "type": "fire",
+   "scene": 1,
+   "at": 0,
+   "args": [
+    5.5
+   ],
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 1,
+   "at": 0.17,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 1,
+   "at": 1.07,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 1,
+   "at": 1.97,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 1,
+   "at": 2.87,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 1,
+   "at": 3.77,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 1,
+   "at": 4.67,
+   "gain": 0.4
+  },
+  {
+   "type": "steps",
+   "scene": 2,
+   "at": 0.1,
+   "args": [
+    3.4,
+    6
+   ],
+   "gain": 0.8
+  },
+  {
+   "type": "bell",
+   "scene": 2,
+   "at": 0.1,
+   "gain": 0.25
+  },
+  {
+   "type": "bell",
+   "scene": 2,
+   "at": 1.35,
+   "gain": 0.25
+  },
+  {
+   "type": "bell",
+   "scene": 2,
+   "at": 2.5,
+   "gain": 0.25
+  },
+  {
+   "type": "water",
+   "scene": 3,
+   "at": 0,
+   "args": [
+    4.5
+   ],
+   "gain": 0.4
+  },
+  {
+   "type": "splash",
+   "scene": 3,
+   "at": 3.3,
+   "gain": 0.6
+  },
+  {
+   "type": "splash",
+   "scene": 3,
+   "at": 3.82,
+   "gain": 0.6
+  },
+  {
+   "type": "splash",
+   "scene": 3,
+   "at": 4.34,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "scene": 3,
+   "at": 2.6,
+   "gain": 0.5
+  },
+  {
+   "type": "whoosh",
+   "scene": 4,
+   "at": 0.6,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 3.45,
+   "gain": 0.6
+  },
+  {
+   "type": "wind",
+   "scene": 5,
+   "at": 0.1,
+   "args": [
+    4
+   ],
+   "gain": 0.4
+  },
+  {
+   "type": "bell",
+   "scene": 5,
+   "line": 1,
+   "at": -0.1,
+   "gain": 0.4
+  },
+  {
+   "type": "creak",
+   "scene": 6,
+   "at": 1.7,
+   "gain": 0.6
+  },
+  {
+   "type": "pop",
+   "scene": 6,
+   "at": 2.25,
+   "gain": 0.8
+  },
+  {
+   "type": "whoosh",
+   "scene": 7,
+   "at": 2.5,
+   "gain": 0.6
+  },
+  {
+   "type": "boom",
+   "scene": 7,
+   "at": 3.0,
+   "gain": 0.9
+  },
+  {
+   "type": "splash",
+   "scene": 7,
+   "at": 3.1,
+   "gain": 0.8
+  },
+  {
+   "type": "clunk",
+   "scene": 8,
+   "at": 0.1,
+   "gain": 0.4
+  },
+  {
+   "type": "bell",
+   "scene": 8,
+   "line": 1,
+   "at": 0.9,
+   "gain": 0.3
+  }
+ ]
+}

@@ -88,7 +88,7 @@ One 5-8 minute video in 16:9 every Saturday, not a short: a REAL event that show
 - If no event passes these checks, publish nothing and say so.
 
 ## L3. Choose the myth
-One Greek myth whose LOGIC matches the event, checked in an ancient text. It opens the video, comes back at the end, and gives the thought to take away. Say that it fits, not that the Greeks foresaw anything. Used so far: Daedalus and the Labyrinth.
+One Greek myth whose LOGIC matches the event, checked in an ancient text. It opens the video, comes back at the end, and gives the thought to take away. Say that it fits, not that the Greeks foresaw anything. Used so far: Daedalus and the Labyrinth; Phaethon and the chariot of the sun.
 
 ## L4. Script and drawings
 - `"format": "long"`, 18-26 scenes, 750-1100 spoken words. Hook in the first 10 seconds, title card, myth, event, turn, "was it evil or careless?", the myth again, what can be done, one question for the viewer. Vary this order between episodes.

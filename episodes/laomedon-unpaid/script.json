@@ -1,0 +1,357 @@
+{
+ "slug": "laomedon-unpaid",
+ "title": "This King Hired Two Gods And Refused To Pay Them #shorts",
+ "description": "King Laomedon of Troy cheated Poseidon and Apollo, then Hercules, and it cost him his city. The unpaid wages, the ears and the six ships are from Homer, Iliad 21 and 5; the sea monster, the veil and the name Priam are from Apollodorus, Library 2.5.9 and 2.6.4. #greekmythology #troy #hercules",
+ "tags": [
+  "greek mythology",
+  "troy",
+  "laomedon",
+  "poseidon",
+  "apollo",
+  "hercules",
+  "hesione",
+  "priam",
+  "shorts"
+ ],
+ "voice": "bm_george",
+ "speed": 1.05,
+ "music": {
+  "mood": "playful",
+  "quiet_scenes": [
+   3,
+   7
+  ]
+ },
+ "sources": [
+  "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:2.5.6-2.5.9",
+  "https://cts.perseids.org/read/greekLit/tlg0548/tlg001/perseus-eng2/2.6.4-2.7.1",
+  "https://cts.perseids.org/read/greekLit/tlg0012/tlg001/perseus-eng3/21.400-21.537",
+  "https://cts.perseids.org/read/greekLit/tlg0012/tlg001/perseus-eng3/5.533-6.37",
+  "https://en.wikipedia.org/wiki/Hesione"
+ ],
+ "scenes": [
+  {
+   "lines": [
+    {
+     "say": "A king of Troy hired two gods to build his walls, then refused to pay."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "Poseidon and Apollo had come disguised as workmen, to test him."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "When they asked for their wages, [Laomedon](/lAˈɒmɪdən/) threatened to cut off their ears."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "So Poseidon sent a sea monster. The price of peace was the king's daughter, [Hesione](/hɪsˈIəni/)."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "Hercules offered to save her, for the king's finest horses."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "He beat the monster. And once again, the king refused to pay."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "So Hercules returned with six ships, and Troy fell, long before the wooden horse."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "One prince was left, about to be sold as a slave. His sister took off her veil, and bought him."
+    }
+   ]
+  },
+  {
+   "tail": 1.5,
+   "lines": [
+    {
+     "say": "He became King [Priam](/prˈIəm/), a name the Greeks took to mean bought.",
+     "pause": 0.35
+    },
+    {
+     "say": "The father never paid his debts. The daughter did."
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "type": "creak",
+   "scene": 0,
+   "at": 0.3,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 0,
+   "at": 1.3,
+   "gain": 0.4
+  },
+  {
+   "type": "whoosh",
+   "scene": 0,
+   "at": 3.08,
+   "gain": 0.7
+  },
+  {
+   "type": "pop",
+   "scene": 0,
+   "at": 3.48,
+   "gain": 0.5
+  },
+  {
+   "type": "creak",
+   "scene": 1,
+   "at": 0.2,
+   "gain": 0.5
+  },
+  {
+   "type": "creak",
+   "scene": 1,
+   "at": 2.6,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 1,
+   "at": 1.1,
+   "gain": 0.5
+  },
+  {
+   "type": "bell",
+   "scene": 1,
+   "at": 2.04,
+   "gain": 0.4
+  },
+  {
+   "type": "whoosh",
+   "scene": 2,
+   "at": 1.85,
+   "gain": 0.6
+  },
+  {
+   "type": "clunk",
+   "scene": 2,
+   "at": 2.22,
+   "gain": 0.5
+  },
+  {
+   "type": "clunk",
+   "scene": 2,
+   "at": 2.82,
+   "gain": 0.5
+  },
+  {
+   "type": "clunk",
+   "scene": 2,
+   "at": 3.42,
+   "gain": 0.5
+  },
+  {
+   "type": "water",
+   "scene": 3,
+   "at": 0,
+   "gain": 0.45,
+   "args": [
+    6
+   ]
+  },
+  {
+   "type": "thunder",
+   "scene": 3,
+   "at": 0.05,
+   "gain": 0.6
+  },
+  {
+   "type": "splash",
+   "scene": 3,
+   "at": 0.35,
+   "gain": 0.8
+  },
+  {
+   "type": "wind",
+   "scene": 3,
+   "at": 2.8,
+   "gain": 0.45,
+   "args": [
+    3.2
+   ]
+  },
+  {
+   "type": "steps",
+   "scene": 4,
+   "at": 0.1,
+   "gain": 0.8,
+   "args": [
+    4,
+    9
+   ]
+  },
+  {
+   "type": "pop",
+   "scene": 4,
+   "at": 2.25,
+   "gain": 0.6
+  },
+  {
+   "type": "water",
+   "scene": 5,
+   "at": 0,
+   "gain": 0.4,
+   "args": [
+    1.7
+   ]
+  },
+  {
+   "type": "boom",
+   "scene": 5,
+   "at": 0.85,
+   "gain": 0.9
+  },
+  {
+   "type": "splash",
+   "scene": 5,
+   "at": 1.15,
+   "gain": 0.8
+  },
+  {
+   "type": "creak",
+   "scene": 5,
+   "at": 1.74,
+   "gain": 0.5
+  },
+  {
+   "type": "boom",
+   "scene": 5,
+   "at": 2.14,
+   "gain": 0.6
+  },
+  {
+   "type": "clunk",
+   "scene": 5,
+   "at": 3.4,
+   "gain": 0.9
+  },
+  {
+   "type": "water",
+   "scene": 6,
+   "at": 0,
+   "gain": 0.45,
+   "args": [
+    5.5
+   ]
+  },
+  {
+   "type": "drum",
+   "scene": 6,
+   "at": 0.4,
+   "gain": 0.6
+  },
+  {
+   "type": "drum",
+   "scene": 6,
+   "at": 1.2,
+   "gain": 0.6
+  },
+  {
+   "type": "drum",
+   "scene": 6,
+   "at": 2.0,
+   "gain": 0.6
+  },
+  {
+   "type": "boom",
+   "scene": 6,
+   "at": 2.47,
+   "gain": 0.9
+  },
+  {
+   "type": "boom",
+   "scene": 6,
+   "at": 3.07,
+   "gain": 0.7
+  },
+  {
+   "type": "thunder",
+   "scene": 6,
+   "at": 2.52,
+   "gain": 0.5
+  },
+  {
+   "type": "wind",
+   "scene": 7,
+   "at": 0.2,
+   "gain": 0.3,
+   "args": [
+    5
+   ]
+  },
+  {
+   "type": "whoosh",
+   "scene": 7,
+   "at": 3.56,
+   "gain": 0.6
+  },
+  {
+   "type": "bell",
+   "scene": 7,
+   "at": 5.07,
+   "gain": 0.4
+  },
+  {
+   "type": "bell",
+   "scene": 8,
+   "at": 0.6,
+   "gain": 0.3
+  },
+  {
+   "type": "clunk",
+   "scene": 8,
+   "at": 4.52,
+   "gain": 0.7
+  },
+  {
+   "type": "clunk",
+   "scene": 8,
+   "at": 4.92,
+   "gain": 0.7
+  },
+  {
+   "type": "clunk",
+   "scene": 8,
+   "at": 6.3,
+   "gain": 0.9
+  },
+  {
+   "type": "bell",
+   "scene": 8,
+   "at": 6.4,
+   "gain": 0.5
+  }
+ ]
+}

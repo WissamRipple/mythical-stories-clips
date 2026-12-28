@@ -72,11 +72,11 @@ If the upload fails for any other reason, try once more. Then stop, do not add t
 Finish with one short sentence in Swedish: the title and the link.
 
 # The weekly long video
-One 5-8 minute video in 16:9 every Saturday, not a short: a REAL event that shows a danger of AI, told side by side with one Greek myth. No approval needed. Model episode: `episodes/long-01-escaped-test` (look at its `sheet` before you start).
+One 5-8 minute video in 16:9 every Saturday, not a short: a REAL event that shows a danger of AI, told on its own. The owner decided on 28 December 2026: PURE AI, no myths. No Greek or Roman gods, stories, names, temples, columns, key patterns or chariots in the script, the drawings, the title, the tags or the thumbnail. He also uploads these videos HIMSELF: the run makes the files and sends them to him, and never uploads a long video.
+The two older episodes, `episodes/long-01-escaped-test` and `episodes/long-02-nine-seconds`, still mix in a myth. Use them as models for craft, pace and fact-checking only (look at the `sheet` of long-02 before you start), not for structure.
 
 ## L1. Check first
-- `pending_long.json` holds finished long videos that wait for an upload. If it holds any, take the oldest. If the entry has `video_url`, the finished file is already online: check with `git ls-remote origin upload-long` that the branch still points at the commit in the link (the raw link itself cannot be opened from the shell; the uploading service can), and go straight to L6 step 2 with it (and `thumb_url` for the thumbnail). If not, `render` it first. End the run there. Otherwise make a new one.
-- Stop if `published.json` already has an entry with `"format": "long"` from the last 5 days. Never repeat an event or a myth pairing.
+- Stop if `published.json` already has an entry with `"format": "long"` from the last 5 days. Never repeat an event.
 
 ## L2. Choose a real event
 - Documented, recent if possible, with a clear story: who, what, when, how it was found, what changed. Search for the newest AI incidents (for example metr.org/agent-incidents, oecd.ai/en/incidents, incidentdatabase.ai) and pick the one with the best evidence and the best story.
@@ -85,25 +85,25 @@ One 5-8 minute video in 16:9 every Saturday, not a short: a REAL event that show
 - Be fair. Tell what went wrong and what worked. Vary the companies: do not go after the same one twice in a row, and treat Anthropic, which makes the model that writes these videos, exactly like the others. If Anthropic or its competitors are part of the story, say in the video and in the description that it was made with Claude, by Anthropic.
 - Leave out: private people's names, victims who are children, suicide and self-harm, party politics and elections, wars, accusations that are not proven, instructions that would help anyone repeat an attack. Company names are fine; no logos and no lookalikes of real people.
 - No doom and no predictions stated as facts. The video shows a real danger and also what can be done about it.
-- If no event passes these checks, publish nothing and say so.
+- If no event passes these checks, make nothing and say so.
 
-## L3. Choose the myth
-One Greek myth whose LOGIC matches the event, checked in an ancient text. It opens the video, comes back at the end, and gives the thought to take away. Say that it fits, not that the Greeks foresaw anything. Used so far: Daedalus and the Labyrinth; Phaethon and the chariot of the sun.
+## L3. Find the angle
+One clear idea that the viewer takes away, said in one sentence (long-02: an instruction is advice, not a lock). Explain the technology it rests on in plain words, with an everyday comparison (keys, doors, forms, traffic), so that someone who knows nothing about AI can follow. More facts, less mood: what happened step by step, how it works, why nobody stopped it, how common it is if a source says so, what changed, what the viewer can do.
 
 ## L4. Script and drawings
-- `"format": "long"`, 18-26 scenes, 750-1100 spoken words. Hook in the first 10 seconds, title card, myth, event, turn, "was it evil or careless?", the myth again, what can be done, one question for the viewer. Vary this order between episodes.
+- `"format": "long"`, 18-26 scenes, 750-1100 spoken words. Hook in the first 10 seconds, title card, the event, how the technology works, the turn, who or what was to blame, what changed, what can be done, one question for the viewer. Vary this order between episodes.
 - `chapters` (scene number: name), `music.sections`, `sources`, and in `description` the words CHAPTERS_HERE and SOURCES_HERE plus a paragraph on how the video was made and one on what is uncertain.
 - Voicing takes about 10 minutes the first time. Run `plan` in the background with a long timeout; it keeps what is finished.
-- Draw with `studio/engine.js` and `studio/wide.js` (1920x1080): `cam room hatch rack bot board note shelves gate key maze owl timeline alarmBell temple column coast warship wing flyer daedalus minos src glow grad carve`. `bot` is the channel's figure for an AI agent. Add new props for the new subject to `wide.js`; every episode needs at least four things drawn for it alone. Do not reuse whole scenes from an earlier episode.
+- Draw with `studio/engine.js` and `studio/wide.js` (1920x1080): `cam room hatch rack bot board note shelves gate key maze owl timeline alarmBell temple column coast warship wing flyer daedalus minos src glow grad carve`. That list also holds Greek props from the older episodes (`maze temple column coast warship wing flyer daedalus minos`, the chariot, the sun god): leave them out. `bot` looks like a Greek vase with a helmet, so draw a new, modern figure for the AI agent in `wide.js` the first time, call it `agent`, keep it the same from then on, and give it no likeness to a known robot or logo. Add new props for the new subject to `wide.js`; every episode needs at least four things drawn for it alone. Do not reuse whole scenes from an earlier episode.
 - Captions 84-150 px at the top or beside the drawing (`cap` takes `x` and `w`), sources small at the bottom left with `src`. Something moves in every shot, and a shot lasts at most about 8 seconds.
 - `thumbnail(() => {...})`: one big figure, at most five words, readable at stamp size.
 
 ## L5. Look, fix, render
 `sheet` gives several pictures: look at all of them, fix, repeat. `thumb`, look at it. `render` takes 20-40 minutes: run it in the background with a long timeout and wait for it, or run it again if it is cut off; finished scenes are kept. The file must stay under 95 MB.
 
-## L6. Publish
-1. Commit the episode and push. `studio/publish.sh <slug>` prints the video link and the thumbnail link.
-2. `youtube_upload_video`: account `247834`, title and tags from the script, description from `python3 studio/make.py <slug> desc`, `category_id` "27", `made_for_kids` false, `privacy_status` "public".
-3. `youtube_update_video_thumbnail` with the thumbnail link. If YouTube refuses it because the channel is not verified, leave it and tell the owner to verify the channel at youtube.com/verify.
-4. Log it in `published.json` with `"format": "long"`, `event` and `myth`, and remove it from `pending_long.json`. If the daily upload limit is reached, put it in `pending_long.json` instead, with the two links as `video_url` and `thumb_url`.
-Same rules for failures as in step 6.
+## L6. Hand over (no upload)
+1. Commit the episode and push. Do not run `studio/publish.sh` and do not call `youtube_upload_video`.
+2. Send the owner three files with `SendUserFile`: the video, `thumb.jpg`, and a text file with title, tags and the description from `python3 studio/make.py <slug> desc`.
+3. Log it in `published.json` with `"format": "long"`, `event`, `"video_id": ""` and `"note": "The owner uploads this one himself. Do not upload it again."`, commit and push.
+4. Notify him that the video is ready. In the closing message, in Swedish: the title, the event, the category Education, not made for kids, that image and voice are made with AI, and anything uncertain about the facts.
+A missing video is better than a wrong one.

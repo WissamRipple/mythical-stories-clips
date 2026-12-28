@@ -1,0 +1,583 @@
+{
+ "slug": "midas-ai-2",
+ "series": "ai-2",
+ "title": "This King Gave A God The Worst Prompt Ever #shorts",
+ "description": "King Midas got exactly what he said, not what he meant, and in Ovid's telling the god saw the mistake and granted it anyway. From Ovid, Metamorphoses 11; the golden daughter is a much later addition, told by Nathaniel Hawthorne in the 1850s. #greekmythology #midas #ai",
+ "tags": [
+  "greek mythology",
+  "midas",
+  "king midas",
+  "golden touch",
+  "dionysus",
+  "bacchus",
+  "ovid",
+  "ai",
+  "ai prompt",
+  "shorts"
+ ],
+ "voice": "bm_george",
+ "speed": 1.06,
+ "music": {
+  "mood": "mystery",
+  "quiet_scenes": [
+   3,
+   6
+  ]
+ },
+ "sources": [
+  "https://fgh.perseids.org/read/latinLit/phi0959/phi006/perseus-eng4/11.85-11.146",
+  "https://www.theoi.com/Heros/Midas.html",
+  "https://en.wikipedia.org/wiki/Midas"
+ ],
+ "scenes": [
+  {
+   "lines": [
+    {
+     "say": "A king bit into his dinner, and it turned to gold between his teeth."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "[Midas](/mˈIdəs/) had looked after the wine god's old foster father."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "So the god offered him any reward."
+    },
+    {
+     "say": "He said, let everything I touch turn to gold."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "The poet [Ovid](/ˈɒvɪd/) says the god grieved, and granted it anyway."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "A twig, a stone, an apple, all gold."
+    },
+    {
+     "say": "Then the king got hungry."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "Even his wine became liquid gold."
+    },
+    {
+     "say": "He was rich, and he was starving."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "The golden daughter is not in [Ovid](/ˈɒvɪd/)."
+    },
+    {
+     "say": "She was added some eighteen centuries later."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "At last he washed it off in a river, which carried gold ever after."
+    }
+   ]
+  },
+  {
+   "tail": 1.5,
+   "lines": [
+    {
+     "say": "Machines, too, do what we say, not always what we mean."
+    },
+    {
+     "say": "So who was wrong: the man who asked, or the god who knew?"
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "type": "whoosh",
+   "scene": 0,
+   "at": 0.95,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "scene": 0,
+   "at": 1.25,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 0,
+   "at": 2.16,
+   "gain": 0.9
+  },
+  {
+   "type": "bell",
+   "scene": 0,
+   "at": 2.2,
+   "gain": 0.6
+  },
+  {
+   "type": "boom",
+   "scene": 0,
+   "at": 2.16,
+   "gain": 0.5
+  },
+  {
+   "type": "crowd",
+   "scene": 1,
+   "at": 0,
+   "gain": 0.4,
+   "args": [
+    4.2
+   ]
+  },
+  {
+   "type": "tick",
+   "scene": 1,
+   "at": 0.05,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 1,
+   "at": 0.46,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 1,
+   "at": 0.87,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 1,
+   "at": 1.28,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 1,
+   "at": 1.69,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 1,
+   "at": 2.1,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 1,
+   "at": 2.51,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 1,
+   "at": 2.92,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 1,
+   "at": 3.33,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 1,
+   "at": 3.74,
+   "gain": 0.4
+  },
+  {
+   "type": "thunder",
+   "scene": 2,
+   "at": 0.1,
+   "gain": 0.5
+  },
+  {
+   "type": "wind",
+   "scene": 2,
+   "at": 0.2,
+   "gain": 0.4,
+   "args": [
+    2.6
+   ]
+  },
+  {
+   "type": "whoosh",
+   "scene": 2,
+   "at": 2.9,
+   "gain": 0.5
+  },
+  {
+   "type": "pop",
+   "scene": 2,
+   "at": 3.05,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "scene": 2,
+   "at": 3.12,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "scene": 2,
+   "at": 3.19,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "scene": 2,
+   "at": 3.26,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "scene": 2,
+   "at": 3.33,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "scene": 2,
+   "at": 3.4,
+   "gain": 0.4
+  },
+  {
+   "type": "bell",
+   "scene": 2,
+   "at": 5.2,
+   "gain": 0.4
+  },
+  {
+   "type": "wind",
+   "scene": 3,
+   "at": 0,
+   "gain": 0.4,
+   "args": [
+    2.4
+   ]
+  },
+  {
+   "type": "water",
+   "scene": 3,
+   "at": 1.9,
+   "gain": 0.4,
+   "args": [
+    0.5
+   ]
+  },
+  {
+   "type": "whoosh",
+   "scene": 3,
+   "at": 2.4,
+   "gain": 0.6
+  },
+  {
+   "type": "bell",
+   "scene": 3,
+   "at": 2.85,
+   "gain": 0.7
+  },
+  {
+   "type": "boom",
+   "scene": 3,
+   "at": 2.85,
+   "gain": 0.6
+  },
+  {
+   "type": "bell",
+   "scene": 4,
+   "at": 0.7,
+   "gain": 0.5
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 0.7,
+   "gain": 0.5
+  },
+  {
+   "type": "bell",
+   "scene": 4,
+   "at": 1.33,
+   "gain": 0.5
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 1.33,
+   "gain": 0.5
+  },
+  {
+   "type": "bell",
+   "scene": 4,
+   "at": 2.01,
+   "gain": 0.5
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 2.01,
+   "gain": 0.5
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 3.83,
+   "gain": 0.8
+  },
+  {
+   "type": "bell",
+   "scene": 4,
+   "at": 3.83,
+   "gain": 0.3
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 4.33,
+   "gain": 0.8
+  },
+  {
+   "type": "bell",
+   "scene": 4,
+   "at": 4.33,
+   "gain": 0.3
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 4.78,
+   "gain": 0.8
+  },
+  {
+   "type": "bell",
+   "scene": 4,
+   "at": 4.78,
+   "gain": 0.3
+  },
+  {
+   "type": "water",
+   "scene": 5,
+   "at": 0.35,
+   "gain": 0.7,
+   "args": [
+    2.4
+   ]
+  },
+  {
+   "type": "bell",
+   "scene": 5,
+   "at": 0.9,
+   "gain": 0.4
+  },
+  {
+   "type": "boom",
+   "scene": 5,
+   "at": 2.95,
+   "gain": 0.5
+  },
+  {
+   "type": "creak",
+   "scene": 5,
+   "at": 3.5,
+   "gain": 0.4
+  },
+  {
+   "type": "creak",
+   "scene": 5,
+   "at": 4.4,
+   "gain": 0.4
+  },
+  {
+   "type": "creak",
+   "scene": 6,
+   "at": 0.1,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 6,
+   "at": 1.85,
+   "gain": 0.8
+  },
+  {
+   "type": "whoosh",
+   "scene": 6,
+   "at": 2.8,
+   "gain": 0.6
+  },
+  {
+   "type": "clunk",
+   "scene": 6,
+   "at": 3.25,
+   "gain": 0.5
+  },
+  {
+   "type": "bell",
+   "scene": 6,
+   "at": 3.6,
+   "gain": 0.3
+  },
+  {
+   "type": "water",
+   "scene": 7,
+   "at": 0,
+   "gain": 0.8,
+   "args": [
+    4.9
+   ]
+  },
+  {
+   "type": "splash",
+   "scene": 7,
+   "at": 0.2,
+   "gain": 0.6
+  },
+  {
+   "type": "bell",
+   "scene": 7,
+   "at": 2.8,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 8,
+   "at": 0.15,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 8,
+   "at": 0.25,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 8,
+   "at": 0.35,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 8,
+   "at": 0.45,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 8,
+   "at": 0.55,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 8,
+   "at": 0.65,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 8,
+   "at": 0.75,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 8,
+   "at": 0.85,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 8,
+   "at": 0.95,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 8,
+   "at": 1.05,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 8,
+   "at": 1.15,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 8,
+   "at": 1.25,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "scene": 8,
+   "at": 1.6,
+   "gain": 0.7
+  },
+  {
+   "type": "pop",
+   "scene": 8,
+   "at": 2.05,
+   "gain": 0.6
+  },
+  {
+   "type": "bell",
+   "scene": 8,
+   "at": 2.1,
+   "gain": 0.6
+  },
+  {
+   "type": "whoosh",
+   "scene": 8,
+   "at": 3.65,
+   "gain": 0.4
+  },
+  {
+   "type": "drum",
+   "scene": 8,
+   "at": 4.8,
+   "gain": 0.7
+  },
+  {
+   "type": "drum",
+   "scene": 8,
+   "at": 5.95,
+   "gain": 0.7
+  },
+  {
+   "type": "bell",
+   "scene": 8,
+   "at": 7.44,
+   "gain": 0.5
+  }
+ ]
+}

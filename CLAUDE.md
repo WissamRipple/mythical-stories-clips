@@ -1,7 +1,7 @@
 # Making one short, start to finish
 
 One run makes and publishes ONE video. The channel owner has asked for this to run without approvals.
-Since 24 December 2026 the channel makes ONLY Greek myths, in English, four times a week. The older episodes in this repository are true events: use them as models for craft, not for subject.
+Since 24 December 2026 the channel makes ONLY Greek myths, in English, four times a week. The older episodes in this repository are true events: they are old, in look as well as subject: `episodes/argos-waited` is the model now.
 Everything needed is in this repository. Do not install packages or download anything.
 Steps 1-6 are for the shorts. The weekly LONG video (Saturdays) has its own part at the end, "The weekly long video". Only a run that was asked for the long video uses it; such a run skips steps 1-4.
 
@@ -27,8 +27,8 @@ Only Greek mythology. The 47 myths from spring 2026 had a typical (median) 904 v
 The owner decided on 28 December 2026: the shorts are pure myths. The series "The Greeks Feared AI First" ended after part 2 (Talos, Midas). No mention of AI, robots, computers or technology in the script, captions, drawings, title, description, tags or hashtags, and no `series` field. The myths that were planned for it (the golden maidens of Hephaestus, Pandora, Daedalus and Icarus, Pygmalion, Prometheus) may be told as ordinary myths, under the same rules as all others.
 
 ## 3. Write `episodes/<slug>/script.json`
-Copy the shape of `episodes/emu-war-1932/script.json`.
-- 7-9 scenes, 90-120 spoken words, 35-50 seconds. British narrator, short plain sentences of at least 5 words (very short ones sound clipped).
+Copy the shape of `episodes/argos-waited/script.json`. It must have `"look": "cast"`.
+- 7-10 scenes, 90-120 spoken words, 35-50 seconds. British narrator, short plain sentences of at least 5 words (very short ones sound clipped).
 - Scene 0 is the hook: the strangest thing in the myth, said at once. No "did you know", no greeting, no "like and subscribe".
 - The end pays off the hook.
 - `title`: under 70 characters, honest, ends with ` #shorts`. The best titles named no one and teased the drama, such as "This King Outsmarted Death Twice And Paid Forever". `description`: 1-2 sentences, the ancient source it comes from, and 3 hashtags with #greekmythology among them.
@@ -37,17 +37,20 @@ Copy the shape of `episodes/emu-war-1932/script.json`.
 - `python3 studio/make.py <slug> plan` checks it and prints when each line is spoken. Names it does not know must be written `[Name](/ipa/)` in British sounds, e.g. `[Vasa](/vˈɑːsə/)`. Symbols used: A=ay I=eye Q=oh W=ow Y=oy, ʤ=j ʧ=ch, ˈ before the stressed vowel.
 
 ## 4. Draw `episodes/<slug>/scenes.js`
+The owner decided on 1 January 2027: the old flat figures were too impersonal. Every short is now told through FACES, in the soft painted look of `episodes/argos-waited`. That episode is the model: look at its `sheet` and read its `scenes.js` before you start. The older episodes are not models for the look any more.
 `episode([ (t, L, T) => {...}, ... ])`, one function for each scene: `t` = seconds into the scene, `L[j].s` / `L[j].e` = when line j starts / ends, `T` = scene length. Tie every movement and caption to `L`, not to fixed seconds.
-- Read `studio/engine.js` first. It has: `sky sun moon stars hills ground sea wheat tree bush house town crowd person wheel puffs rain flames gulls flag`, captions `cap small big stamp bracket count`, easing `pr es eo ei back mix`, colours `P`, repeatable randomness `rnd(i)` (never `Math.random`).
-- Draw the subject itself by hand, with real, recognisable detail and carved lines, like `emu()` and `lewis()` in the emu episode and the ship in `examples/vasa-1628-scenes.js`. This is what makes the video worth watching. Do not make a video of text on backgrounds.
-- Something must move in every scene. Vary the shots: wide, close, from the side, cutaway, counter, map.
-- Keep the look: flat linocut poster, limited palette, paper grain. Give each episode its own colours.
-- Safe area: captions between y 200 and 620; nothing important below y 1560 or right of x 930 between y 900 and 1560 (YouTube's buttons). Captions 2-6 words a line, at most two lines, 104-170 px, dark ink on light skies, cream on dark. Mark key words with `*stars*`.
+- Read `studio/cast.js` (the guide is at the top) and `studio/engine.js`. Cast: `face bust man3 dog dogLie furBody hand3 limb3 cloth`, feelings `sad joy fear anger tender proud tired shock` that can be mixed, `look` for the eyes, `yaw pitch roll` for the head, `tear`, `age`, `talk(L[j],t)` for a mouth that follows the voice. Places and light: `set light dark motes wall3 cam3`. Put every figure inside `shadowed(() => ...)`, and far or near ones inside `soft(() => ..., px)`.
+- People first. At least half of the shots are close-ups or half figures where the viewer can read a face. Every scene must answer: what does this person feel NOW, and what changes in the face while we watch? Turn the head, move the eyes before the head, let a smile fade, let a hand stop half way. Let people look at each other, and at least once straight at the viewer.
+- Give each main person one look that is theirs alone (hair, beard, colour of cloth, eyes) and keep it through the whole video. Mix ages, skin tones and hair. Animals and monsters get faces and feelings too: draw new ones in the same soft way, and add good ones to `cast.js` for later.
+- Show the moment itself, not a symbol of it. No diagrams, icons, numbers in circles or text on props.
+- Light tells the mood: one warm or cold source in each place, blurred background behind close-ups, dust or sparks in the air, a slow camera move with `cam3`. Paint each place once with `set`.
+- No black outlines, no flat single-colour shapes. Give each episode its own colours and its own places; do not reuse whole scenes from an earlier one.
+- Safe area: captions between y 190 and 620, never over a face; nothing important below y 1560 or right of x 930 between y 900 and 1560 (YouTube's buttons). Captions 2-6 words, at most two lines, 110-150 px, cream and gold with a soft shadow (`say` in the model episode). Mark key words with `*stars*`.
 - Captions say the same facts as the voice, shorter.
 
 ## 5. Look, fix, render
-1. `python3 studio/make.py <slug> sheet`, then open `build/<slug>/sheet.jpg` and look at every frame: text cut off or on top of a drawing, unreadable colours, odd anatomy, empty scenes. Fix and repeat until it is as good as the emu episode. Use `stills` for a closer look.
-2. `python3 studio/make.py <slug> render` (about 2 minutes; give the command 10).
+1. `python3 studio/make.py <slug> sheet`, then open `build/<slug>/sheet.jpg` and look at every frame: text cut off or on top of a drawing, unreadable colours, odd anatomy, a hand over a face, eyes that look the wrong way, stiff or blank faces, empty scenes. Fix and repeat until it is as good as the Argos episode. Use `stills` for a closer look.
+2. `python3 studio/make.py <slug> render`. The painted look takes about 10-15 minutes: run it in the background and wait for it, or run it again if it is cut off; finished scenes are kept.
 
 ## 6. Publish
 1. Commit `episodes/<slug>` to `main` and push.

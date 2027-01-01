@@ -13,11 +13,13 @@ from scipy.signal import resample_poly
 HERE=os.path.dirname(os.path.abspath(__file__));ROOT=os.path.dirname(HERE);sys.path.insert(0,HERE)
 import voice,sound
 slug,mode=sys.argv[1],sys.argv[2];EP=f'{ROOT}/episodes/{slug}';OUT=f'{ROOT}/build/{slug}';os.makedirs(OUT,exist_ok=True)
-S=json.load(open(f'{EP}/script.json'));SR=44100;LONG=S.get('format')=='long';FPS=24 if LONG else 30;SZ=(1920,1080) if LONG else (1080,1920)
+S=json.load(open(f'{EP}/script.json'));SR=44100;LONG=S.get('format')=='long';CAST=S.get('look')=='cast';FPS=24 if LONG else 30;SZ=(1920,1080) if LONG else (1080,1920)
 def voiced(txt,speed):
     h=hashlib.sha1(f'{txt}|{speed}|{S.get("voice","bm_george")}'.encode()).hexdigest()[:16];p=f'{OUT}/v_{h}.npy'
     if os.path.exists(p):return np.load(p)
     x=resample_poly(voice.speak(txt,speed,S.get('voice','bm_george')),147,80).astype(np.float32);np.save(p,x);return x
+def env(x):  # loudness 30 times a second, 0-1: the mouths follow it
+    n=SR//30;e=np.array([np.sqrt(np.mean(x[i:i+n]**2)) for i in range(0,len(x),n)]);return [round(float(v),2) for v in np.clip(e/(np.percentile(e,95)+1e-6),0,1)]
 def plan():
     bad=[(l['say'],b) for s in S['scenes'] for l in s['lines'] for b in [voice.phonemes(l['say'])[1]] if b]
     if bad:raise SystemExit('Words without a known sound, write them as [word](/ipa/):\n'+'\n'.join(f'  {b}  in  {a}' for a,b in bad))
@@ -25,7 +27,7 @@ def plan():
     for i,s in enumerate(S['scenes']):
         t=s.get('lead',.12 if i==0 else .3);L=[]
         for j,l in enumerate(s['lines']):
-            x=voiced(l['say'],l.get('speed',S.get('speed',1.0)));d=len(x)/SR;L.append({'s':round(t,3),'e':round(t+d,3)});clips.append((T+t,x));t+=d+l.get('pause',.25)
+            x=voiced(l['say'],l.get('speed',S.get('speed',1.0)));d=len(x)/SR;L.append({'s':round(t,3),'e':round(t+d,3),**({'a':env(x)} if CAST else {})});clips.append((T+t,x));t+=d+l.get('pause',.25)
         dur=t-s['lines'][-1].get('pause',.25)+s.get('tail',1.2 if i==len(S['scenes'])-1 else .3);dur=max(dur,s.get('min',0));dur=round(dur*FPS)/FPS
         sc.append({'start':round(T,4),'dur':dur,'lines':L});T+=dur
     json.dump({'total':T,'scenes':sc},open(f'{OUT}/timeline.json','w'))
@@ -33,14 +35,14 @@ def plan():
     if not LONG and T>58:raise SystemExit(f'Too long: {T:.1f} s. Shorts must stay under 58 s; aim for 35-50. Cut words.')
     return T,sc,clips
 T,TL,clips=plan()
-def key(i):return hashlib.sha1(b''.join(open(f,'rb').read() for f in(f'{EP}/scenes.js',f'{HERE}/engine.js',f'{HERE}/wide.js'))+json.dumps([TL[i],SZ]).encode()).hexdigest()
+def key(i):return hashlib.sha1(b''.join(open(f,'rb').read() for f in(f'{EP}/scenes.js',f'{HERE}/engine.js',f'{HERE}/wide.js',*([f'{HERE}/cast.js'] if CAST else [])))+json.dumps([TL[i],SZ]).encode()).hexdigest()
 def done(i):
     k=f'{OUT}/s{i}.key';return os.path.exists(k) and os.path.exists(f'{OUT}/s{i}.mp4') and open(k).read()==key(i)
 def page(p):
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome' if os.path.exists('/usr/bin/google-chrome') else None,args=['--no-sandbox','--allow-file-access-from-files','--disable-background-networking'])
     g=b.new_page(viewport={'width':SZ[0],'height':SZ[1]});g.add_init_script(f'window.SIZE=[{SZ[0]},{SZ[1]}]');err=[];g.on('pageerror',lambda e:err.append(str(e)))
     g.goto(f'file://{HERE}/stage.html');g.evaluate("Promise.all([document.fonts.load('100px Anton'),document.fonts.load('50px Crim')])")
-    g.evaluate('t=>{window.TL=t}',{'total':T,'scenes':TL});LONG and g.add_script_tag(path=f'{HERE}/wide.js');g.add_script_tag(path=f'{EP}/scenes.js')
+    g.evaluate('t=>{window.TL=t}',{'total':T,'scenes':TL});LONG and g.add_script_tag(path=f'{HERE}/wide.js');CAST and g.add_script_tag(path=f'{HERE}/cast.js');g.add_script_tag(path=f'{EP}/scenes.js')
     if err:raise SystemExit('scenes.js: '+'; '.join(err))
     if g.evaluate('SCENES.length')!=len(TL):raise SystemExit('scenes.js must give episode([...]) one function for each scene in script.json')
     shot=lambda i,t:base64.b64decode(g.evaluate(f'frame({i},{t})').split(',')[1]);shot.page=g;return b,shot

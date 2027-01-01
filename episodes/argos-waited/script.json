@@ -1,0 +1,474 @@
+{
+ "slug": "argos-waited",
+ "look": "cast",
+ "title": "His Dog Waited 20 Years To See Him Again #shorts",
+ "description": "Odysseus comes home in disguise, and the only one at his gate who knows him is Argos, the dog he raised before the war. From Homer, Odyssey 17, where Odysseus has to look aside and hide a tear. #greekmythology #odyssey #dog",
+ "tags": [
+  "greek mythology",
+  "odysseus",
+  "argos",
+  "odyssey",
+  "homer",
+  "loyal dog",
+  "greek myths",
+  "ithaca",
+  "dog story",
+  "shorts"
+ ],
+ "voice": "bm_george",
+ "speed": 1.0,
+ "music": {
+  "mood": "solemn",
+  "quiet_scenes": [
+   0,
+   5,
+   6,
+   8
+  ]
+ },
+ "sources": [
+  "https://atlas.perseus.tufts.edu/nodes/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:17.290",
+  "https://en.wikipedia.org/wiki/Argos_(dog)"
+ ],
+ "scenes": [
+  {
+   "lines": [
+    {
+     "say": "After twenty years, a king came home."
+    },
+    {
+     "say": "Nobody at his gate knew him, except his dog."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "He had raised [Argos](/ˈɑːɡɒs/) as a puppy."
+    },
+    {
+     "say": "Then he sailed away to war."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "Now a goddess had made him look like an old beggar, for other men had taken over his house."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "Even his loyal servant saw a stranger."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "But by the gate lay a dog, too weak to stand."
+    },
+    {
+     "say": "He saw the man, dropped his ears, and wagged his tail."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "[Odysseus](/ədˈɪsiəs/) could not go to him."
+    },
+    {
+     "say": "One hug would have given him away."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "So he looked aside, and wiped away a tear."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "He asked about the dog."
+    },
+    {
+     "say": "The servant said: his master died, far from home."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "[Argos](/ˈɑːɡɒs/) had waited twenty years. He saw his master, and closed his eyes."
+    }
+   ]
+  },
+  {
+   "tail": 2.0,
+   "lines": [
+    {
+     "say": "Everyone else saw a beggar."
+    },
+    {
+     "say": "The dog saw his friend."
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "type": "wind",
+   "scene": 0,
+   "at": 0,
+   "gain": 0.4,
+   "args": [
+    6
+   ]
+  },
+  {
+   "type": "crowd",
+   "scene": 0,
+   "at": 0,
+   "gain": 0.4,
+   "args": [
+    6
+   ]
+  },
+  {
+   "type": "steps",
+   "scene": 0,
+   "at": 0.9,
+   "gain": 0.4,
+   "args": [
+    2,
+    3
+   ]
+  },
+  {
+   "type": "bell",
+   "scene": 0,
+   "at": 4.85,
+   "gain": 0.4
+  },
+  {
+   "type": "wind",
+   "scene": 1,
+   "at": 0,
+   "gain": 0.4,
+   "args": [
+    2.6
+   ]
+  },
+  {
+   "type": "pop",
+   "scene": 1,
+   "at": 0.8,
+   "gain": 0.4
+  },
+  {
+   "type": "water",
+   "scene": 1,
+   "at": 2.7,
+   "gain": 0.5,
+   "args": [
+    2.2
+   ]
+  },
+  {
+   "type": "bell",
+   "scene": 2,
+   "at": 0.7,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "scene": 2,
+   "at": 0.98,
+   "gain": 0.4
+  },
+  {
+   "type": "bell",
+   "scene": 2,
+   "at": 1.26,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "scene": 2,
+   "at": 1.54,
+   "gain": 0.4
+  },
+  {
+   "type": "bell",
+   "scene": 2,
+   "at": 1.82,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "scene": 2,
+   "at": 2.1,
+   "gain": 0.4
+  },
+  {
+   "type": "bell",
+   "scene": 2,
+   "at": 2.38,
+   "gain": 0.4
+  },
+  {
+   "type": "whoosh",
+   "scene": 2,
+   "at": 0.6,
+   "gain": 0.4
+  },
+  {
+   "type": "whoosh",
+   "scene": 2,
+   "at": 3.3,
+   "gain": 0.5
+  },
+  {
+   "type": "crowd",
+   "scene": 2,
+   "at": 3.45,
+   "gain": 0.8,
+   "args": [
+    2.6
+   ]
+  },
+  {
+   "type": "clunk",
+   "scene": 2,
+   "at": 4.1,
+   "gain": 0.5
+  },
+  {
+   "type": "clunk",
+   "scene": 2,
+   "at": 5.0,
+   "gain": 0.5
+  },
+  {
+   "type": "steps",
+   "scene": 3,
+   "at": 0,
+   "gain": 0.5,
+   "args": [
+    3,
+    2.6
+   ]
+  },
+  {
+   "type": "wind",
+   "scene": 3,
+   "at": 0,
+   "gain": 0.4,
+   "args": [
+    3
+   ]
+  },
+  {
+   "type": "wind",
+   "scene": 4,
+   "at": 0,
+   "gain": 0.5,
+   "args": [
+    7
+   ]
+  },
+  {
+   "type": "steps",
+   "scene": 4,
+   "at": 0.2,
+   "gain": 0.4,
+   "args": [
+    2.6,
+    3
+   ]
+  },
+  {
+   "type": "creak",
+   "scene": 4,
+   "at": 1.5,
+   "gain": 0.4
+  },
+  {
+   "type": "whoosh",
+   "scene": 4,
+   "at": 4.45,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 5.62,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 5.86,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 6.09,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 6.33,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 6.56,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 6.79,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 7.03,
+   "gain": 0.4
+  },
+  {
+   "type": "crowd",
+   "scene": 5,
+   "at": 2.7,
+   "gain": 0.5,
+   "args": [
+    2.2
+   ]
+  },
+  {
+   "type": "drum",
+   "scene": 5,
+   "at": 0.9,
+   "gain": 0.4
+  },
+  {
+   "type": "drum",
+   "scene": 5,
+   "at": 2.9,
+   "gain": 0.5
+  },
+  {
+   "type": "wind",
+   "scene": 6,
+   "at": 0,
+   "gain": 0.5,
+   "args": [
+    3.2
+   ]
+  },
+  {
+   "type": "bell",
+   "scene": 6,
+   "at": 1.2,
+   "gain": 0.4
+  },
+  {
+   "type": "wind",
+   "scene": 7,
+   "at": 0,
+   "gain": 0.4,
+   "args": [
+    5.8
+   ]
+  },
+  {
+   "type": "bell",
+   "scene": 7,
+   "at": 3.75,
+   "gain": 0.4
+  },
+  {
+   "type": "wind",
+   "scene": 8,
+   "at": 0,
+   "gain": 0.4,
+   "args": [
+    5.4
+   ]
+  },
+  {
+   "type": "bell",
+   "scene": 8,
+   "at": 3.4,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 8,
+   "at": 0.4,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 8,
+   "at": 0.75,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 8,
+   "at": 1.2,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 8,
+   "at": 1.75,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 8,
+   "at": 2.4,
+   "gain": 0.4
+  },
+  {
+   "type": "wind",
+   "scene": 9,
+   "at": 0,
+   "gain": 0.4,
+   "args": [
+    2.4
+   ]
+  },
+  {
+   "type": "whoosh",
+   "scene": 9,
+   "at": 2.35,
+   "gain": 0.5
+  },
+  {
+   "type": "bell",
+   "scene": 9,
+   "at": 2.5,
+   "gain": 0.5
+  },
+  {
+   "type": "bell",
+   "scene": 9,
+   "at": 4.1,
+   "gain": 0.5
+  }
+ ]
+}

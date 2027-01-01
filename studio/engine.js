@@ -1,6 +1,6 @@
 /* MythicalStories drawing engine: linocut / poster look on a 1080x1920 canvas (1920x1080 when script.json says "format": "long").
    Every function draws in the global context g (or a context c you pass). Time t is in seconds. */
-const cv=document.getElementById('c'),g=cv.getContext('2d',{willReadFrequently:true});
+const cv=document.getElementById('c');let g=cv.getContext('2d',{willReadFrequently:true});const __swap=c=>{g=c};
 const [W,H]=window.SIZE||[1080,1920],TAU=Math.PI*2;cv.width=W;cv.height=H;
 const P={paper:'#efdfbd',paper2:'#e2c898',ink:'#15202a',sea:'#1f626b',sea2:'#174c57',sea3:'#103845',deep:'#0a2733',cream:'#f6ebd0',red:'#c23f2a',gold:'#e8a530',wood:'#7a4527',wood2:'#5b3120',wood3:'#9a5d33',sail:'#f3e6c6',sailS:'#d5bd8d'};
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));

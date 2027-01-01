@@ -1,0 +1,610 @@
+{
+ "slug": "proteus-sealskins",
+ "title": "This Goddess Taught Four Men To Ambush Her Own Dad #shorts",
+ "description": "Menelaus hides under a sealskin to catch Proteus, the sea god who knows everything, and the plan comes from the god's own daughter, Eidothea. From Homer, Odyssey 4, where Proteus asks who helped and never gets an answer. #greekmythology #odyssey #proteus",
+ "tags": [
+  "greek mythology",
+  "proteus",
+  "menelaus",
+  "eidothea",
+  "odyssey",
+  "homer",
+  "sea god",
+  "shapeshifter",
+  "greek gods",
+  "shorts"
+ ],
+ "voice": "bm_george",
+ "speed": 1.08,
+ "music": {
+  "mood": "playful",
+  "quiet_scenes": [
+   6,
+   7
+  ]
+ },
+ "sources": [
+  "https://cts.perseids.org/read/greekLit/tlg0012/tlg002/perseus-eng4/4.306-4.625",
+  "https://www.theoi.com/Pontios/Proteus.html",
+  "https://cts.perseids.org/read/latinLit/phi0690/phi002/perseus-eng2/4.333-4.453"
+ ],
+ "scenes": [
+  {
+   "lines": [
+    {
+     "say": "Four men once hid under stinking sealskins, to ambush a god."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "King [Menelaus](/mˌɛnɪlˈAəs/) was stuck on an island, twenty days without wind."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "The sea god [Proteus](/prˈQtiəs/) knew everything, even the way home."
+    },
+    {
+     "say": "But you had to catch him first."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "So his own daughter gave him away."
+    },
+    {
+     "say": "She brought the skins, and sweet [ambrosia](/ambrˈQziə/) for their noses."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "At noon, [Proteus](/prˈQtiəs/) came ashore to count his seals."
+    },
+    {
+     "say": "He counted the four men first, and suspected nothing."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "Then they grabbed him."
+    },
+    {
+     "say": "He became a lion, a snake, a leopard, a boar, then water, then a tree."
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "They held on, until he was himself again."
+    },
+    {
+     "say": "He asked, which god helped you?"
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "say": "[Menelaus](/mˌɛnɪlˈAəs/) only said: you know that yourself, old man."
+    }
+   ]
+  },
+  {
+   "tail": 1.5,
+   "lines": [
+    {
+     "say": "He told them the way home."
+    },
+    {
+     "say": "But the god who knew everything never got his own answer."
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "type": "water",
+   "scene": 0,
+   "at": 0,
+   "gain": 0.4,
+   "args": [
+    4.2
+   ]
+  },
+  {
+   "type": "pop",
+   "scene": 0,
+   "at": 0.35,
+   "gain": 0.4
+  },
+  {
+   "type": "creak",
+   "scene": 0,
+   "at": 1.5,
+   "gain": 0.4
+  },
+  {
+   "type": "whoosh",
+   "scene": 0,
+   "at": 2.85,
+   "gain": 0.6
+  },
+  {
+   "type": "drum",
+   "scene": 0,
+   "at": 3.2,
+   "gain": 0.7
+  },
+  {
+   "type": "drum",
+   "scene": 0,
+   "at": 3.75,
+   "gain": 0.7
+  },
+  {
+   "type": "creak",
+   "scene": 1,
+   "at": 0.3,
+   "gain": 0.4
+  },
+  {
+   "type": "creak",
+   "scene": 1,
+   "at": 2.6,
+   "gain": 0.4
+  },
+  {
+   "type": "water",
+   "scene": 1,
+   "at": 0,
+   "gain": 0.4,
+   "args": [
+    4
+   ]
+  },
+  {
+   "type": "tick",
+   "scene": 1,
+   "at": 0.82,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 1,
+   "at": 1.035,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 1,
+   "at": 1.25,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 1,
+   "at": 1.4649999999999999,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 1,
+   "at": 1.68,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 1,
+   "at": 1.895,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 1,
+   "at": 2.11,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 1,
+   "at": 2.3249999999999997,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 1,
+   "at": 2.54,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 1,
+   "at": 2.755,
+   "gain": 0.4
+  },
+  {
+   "type": "splash",
+   "scene": 2,
+   "at": 0.1,
+   "gain": 0.7
+  },
+  {
+   "type": "pop",
+   "scene": 2,
+   "at": 0.82,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "scene": 2,
+   "at": 0.98,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "scene": 2,
+   "at": 1.14,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "scene": 2,
+   "at": 1.2999999999999998,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "scene": 2,
+   "at": 1.46,
+   "gain": 0.4
+  },
+  {
+   "type": "whoosh",
+   "scene": 2,
+   "at": 2.45,
+   "gain": 0.4
+  },
+  {
+   "type": "bell",
+   "scene": 2,
+   "at": 3.6,
+   "gain": 0.4
+  },
+  {
+   "type": "whoosh",
+   "scene": 2,
+   "at": 4.35,
+   "gain": 0.6
+  },
+  {
+   "type": "splash",
+   "scene": 2,
+   "at": 4.73,
+   "gain": 0.9
+  },
+  {
+   "type": "water",
+   "scene": 2,
+   "at": 4.8,
+   "gain": 0.5,
+   "args": [
+    1.2
+   ]
+  },
+  {
+   "type": "splash",
+   "scene": 3,
+   "at": 0.05,
+   "gain": 0.5
+  },
+  {
+   "type": "water",
+   "scene": 3,
+   "at": 0.1,
+   "gain": 0.4,
+   "args": [
+    2.5
+   ]
+  },
+  {
+   "type": "steps",
+   "scene": 3,
+   "at": 0.5,
+   "gain": 0.4,
+   "args": [
+    2.4,
+    6
+   ]
+  },
+  {
+   "type": "whoosh",
+   "scene": 3,
+   "at": 3.95,
+   "gain": 0.5
+  },
+  {
+   "type": "bell",
+   "scene": 3,
+   "at": 4.5,
+   "gain": 0.6
+  },
+  {
+   "type": "bell",
+   "scene": 3,
+   "at": 4.9,
+   "gain": 0.4
+  },
+  {
+   "type": "splash",
+   "scene": 4,
+   "at": 0.05,
+   "gain": 0.5
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 0.9,
+   "gain": 0.4
+  },
+  {
+   "type": "clunk",
+   "scene": 4,
+   "at": 1.6,
+   "gain": 0.5
+  },
+  {
+   "type": "water",
+   "scene": 4,
+   "at": 0,
+   "gain": 0.4,
+   "args": [
+    3.2
+   ]
+  },
+  {
+   "type": "pop",
+   "scene": 4,
+   "at": 3.95,
+   "gain": 0.7
+  },
+  {
+   "type": "pop",
+   "scene": 4,
+   "at": 4.33,
+   "gain": 0.7
+  },
+  {
+   "type": "pop",
+   "scene": 4,
+   "at": 4.59,
+   "gain": 0.7
+  },
+  {
+   "type": "pop",
+   "scene": 4,
+   "at": 4.83,
+   "gain": 0.7
+  },
+  {
+   "type": "creak",
+   "scene": 4,
+   "at": 5.7,
+   "gain": 0.5
+  },
+  {
+   "type": "tick",
+   "scene": 4,
+   "at": 5.75,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 4,
+   "at": 5.9,
+   "gain": 0.4
+  },
+  {
+   "type": "whoosh",
+   "scene": 5,
+   "at": 0.05,
+   "gain": 0.7
+  },
+  {
+   "type": "boom",
+   "scene": 5,
+   "at": 0.65,
+   "gain": 0.7
+  },
+  {
+   "type": "crowd",
+   "scene": 5,
+   "at": 0.3,
+   "gain": 0.4,
+   "args": [
+    5.8
+   ]
+  },
+  {
+   "type": "whoosh",
+   "scene": 5,
+   "at": 2.16,
+   "gain": 0.45
+  },
+  {
+   "type": "boom",
+   "scene": 5,
+   "at": 2.28,
+   "gain": 0.8
+  },
+  {
+   "type": "whoosh",
+   "scene": 5,
+   "at": 2.92,
+   "gain": 0.45
+  },
+  {
+   "type": "snare",
+   "scene": 5,
+   "at": 3.04,
+   "gain": 0.8
+  },
+  {
+   "type": "whoosh",
+   "scene": 5,
+   "at": 3.52,
+   "gain": 0.45
+  },
+  {
+   "type": "boom",
+   "scene": 5,
+   "at": 3.64,
+   "gain": 0.8
+  },
+  {
+   "type": "whoosh",
+   "scene": 5,
+   "at": 4.06,
+   "gain": 0.45
+  },
+  {
+   "type": "drum",
+   "scene": 5,
+   "at": 4.18,
+   "gain": 0.8
+  },
+  {
+   "type": "whoosh",
+   "scene": 5,
+   "at": 4.6,
+   "gain": 0.45
+  },
+  {
+   "type": "splash",
+   "scene": 5,
+   "at": 4.72,
+   "gain": 0.8
+  },
+  {
+   "type": "whoosh",
+   "scene": 5,
+   "at": 5.42,
+   "gain": 0.45
+  },
+  {
+   "type": "creak",
+   "scene": 5,
+   "at": 5.54,
+   "gain": 0.8
+  },
+  {
+   "type": "thunder",
+   "scene": 5,
+   "at": 2.3,
+   "gain": 0.4
+  },
+  {
+   "type": "whoosh",
+   "scene": 6,
+   "at": 0.45,
+   "gain": 0.5
+  },
+  {
+   "type": "creak",
+   "scene": 6,
+   "at": 0.2,
+   "gain": 0.5
+  },
+  {
+   "type": "water",
+   "scene": 6,
+   "at": 1.5,
+   "gain": 0.4,
+   "args": [
+    3
+   ]
+  },
+  {
+   "type": "pop",
+   "scene": 6,
+   "at": 4.4,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 7,
+   "at": 0.5,
+   "gain": 0.4
+  },
+  {
+   "type": "tick",
+   "scene": 7,
+   "at": 1.1,
+   "gain": 0.4
+  },
+  {
+   "type": "bell",
+   "scene": 7,
+   "at": 1.95,
+   "gain": 0.4
+  },
+  {
+   "type": "drum",
+   "scene": 7,
+   "at": 3.1,
+   "gain": 0.5
+  },
+  {
+   "type": "wind",
+   "scene": 8,
+   "at": 0,
+   "gain": 0.5,
+   "args": [
+    2.2
+   ]
+  },
+  {
+   "type": "water",
+   "scene": 8,
+   "at": 0,
+   "gain": 0.5,
+   "args": [
+    2.2
+   ]
+  },
+  {
+   "type": "splash",
+   "scene": 8,
+   "at": 0.3,
+   "gain": 0.5
+  },
+  {
+   "type": "whoosh",
+   "scene": 8,
+   "at": 3.35,
+   "gain": 0.4
+  },
+  {
+   "type": "pop",
+   "scene": 8,
+   "at": 3.45,
+   "gain": 0.6
+  },
+  {
+   "type": "bell",
+   "scene": 8,
+   "at": 5.5,
+   "gain": 0.4
+  }
+ ]
+}
